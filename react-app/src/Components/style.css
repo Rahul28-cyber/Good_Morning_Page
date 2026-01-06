@@ -1,0 +1,162 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main Background */
+.main {
+    min-height: 100vh;
+    background: linear-gradient(
+        to top right,
+        #B3E5FC,
+        #FFF9C4,
+        #FFE0B2,
+        #FFB74D
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Main Card */
+.container {
+    width: 55%;
+    height: 477px;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.18);
+}
+
+/* Left Message Section */
+.message {
+    width: 50%;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #4E342E;
+    background: linear-gradient(
+        to bottom right,
+        rgba(255, 183, 77, 0.85),
+        rgba(255, 224, 178, 0.9)
+    );
+}
+
+/* Right Form Section */
+.form {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+}
+
+/* Form Layout */
+form {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Labels */
+label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    position: relative;
+    top: 12px;
+    left: 7px;
+}
+
+img{
+    width: 291px;
+}
+
+/* Inputs */
+input {
+    height: 42px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    padding: 0 14px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+/* Input Focus */
+input:focus {
+    outline: none;
+    border-color: #FF9800;
+    box-shadow: 0 0 0 4px rgba(255, 152, 0, 0.25);
+}
+
+/* Submit Button */
+button {
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: #00CCC1;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 132px;
+    position: relative;
+    left: 32%;
+}
+
+/* Button Hover */
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Button Active */
+button:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+span{
+    font-size: 10px;
+    color: red;
+    position: relative;
+    bottom: 13px;
+    left: 13px;
+}
+.hidden{
+    display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        width: 90%;
+        height: auto;
+    }
+
+    .message,
+    .form {
+        width: 100%;
+    }
+
+    .message {
+        font-size: 24px;
+        padding: 30px;
+        text-align: center;
+    }
+}
